@@ -1,17 +1,10 @@
-# ❤️ ASCII Heart Animation - "I Love You"
+# ASCII Heart Animation
 
 > Original project by [nam3surnam33uxui](https://github.com/nam3surnam33uxui/ascii-heart-animation) (MIT License). Rendered video: [`out.mp4`](out.mp4) — 23.8s, 60fps, 720x704, rendered from `heart_ascii.py`.
 
-English
+A procedural ASCII art animation that creates a 3D beating heart from text characters, complete with matrix-style rain effects, particle systems, and "I love you" in 30 languages.
 
----
-
-<a name="english"></a>
-## 🇬🇧 English
-
-A stunning procedural ASCII art animation that creates a 3D beating heart from text characters, complete with matrix-style rain effects, particle systems, and "I love you" in 30 languages.
-
-### ✨ Features
+### Features
 
 - **Matrix-style intro** - Rain effect that "decodes" the phrase "I love you"
 - **Particle system** - Characters dissolve and fly into the heart shape
@@ -21,11 +14,11 @@ A stunning procedural ASCII art animation that creates a 3D beating heart from t
 - **Rising hearts** - ASCII hearts float up at the end
 - **Twinkling stars** - Procedural star field effect
 
-### 🎥 Demo
+### Demo
 
-Run the script to generate your own video and see the full animation in action!
+[View the rendered video](out.mp4), or run the script to generate it locally.
 
-### 🚀 Usage
+### Usage
 
 #### Basic render
 ```bash
@@ -44,7 +37,7 @@ python heart_ascii.py out.mp4 --range 0 476
 python heart_ascii.py --still 0.5 1.8 4 9 21
 ```
 
-### 📦 Requirements
+### Requirements
 
 - Python 3.x
 - numpy
@@ -61,7 +54,7 @@ pip install numpy opencv-python pillow
 - DejaVu Sans Mono (+Bold)
 - Inter ExtraBold (or falls back to DejaVu Sans Bold)
 
-### 🎨 Technical Details
+### Technical Details
 
 - **Resolution**: 720x704 (or 720x1280 with code panel)
 - **Frame rate**: 60 FPS
@@ -70,7 +63,7 @@ pip install numpy opencv-python pillow
 - **Cell size**: 6x11 pixels
 - **Languages**: English, Spanish, French, German, Italian, Turkish, Filipino, Chinese, Korean, Arabic, Bengali, Persian, Lithuanian, Esperanto, Albanian, Portuguese, Czech, Romanian, Greek, Hawaiian, Georgian, Polish, Latvian, Norwegian, Irish, Russian, Catalan, Basque, Afrikaans, Icelandic
 
-### 🔧 How It Works
+### How It Works
 
 1. **0.0-0.9s** - Matrix rain decodes "I love you"
 2. **1.5-2.4s** - Characters dissolve into particles
@@ -83,10 +76,6 @@ The heart shape is generated using the mathematical formula:
 (x² + y² - 1)³ - x²y³ ≤ 0
 ```
 
-### 📄 License
+### License
 
 MIT License - Feel free to use and modify!
-
-### ❤️ Made with Love
-
-Created using pure Python, numpy, OpenCV, and lots of ❤️
